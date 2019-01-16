@@ -3,7 +3,7 @@
 # Background
 
 The SciTools organisation requires contributor license agreements (CLAs) for all contributions to its projects.
-Since SciTool's inception this has always been an expectation, but [the CLA RFC](https://github.com/SciTools/scitools.org.uk/pull/209) made this requirement explicit, as documented at https://github.com/SciTools/scitools.org.uk/tree/master/documents/scitools_licensing.md.
+Since SciTool's inception this has always been an expectation, but https://github.com/SciTools/scitools.org.uk/pull/209[the CLA RFC] made this requirement explicit, as documented at https://github.com/SciTools/scitools.org.uk/tree/master/documents/scitools_licensing.md.
 
 The scope of this page is to describe the process of _ensuring compliance_ with the aforementioned document.
 
