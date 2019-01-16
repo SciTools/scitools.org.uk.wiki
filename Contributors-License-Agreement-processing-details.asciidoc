@@ -11,6 +11,8 @@ The scope of this page is to describe the process of _ensuring compliance_ with 
 
 A web service, implemented in https://github.com/SciTools-incubator/scitools-cla-checker, runs on each and every pull request (PR) submitted to SciTools (and SciTools-incubator). It is responsible for updating the PR with an indication of whether a CLA exists for all of the changes (commits) being proposed.
 
+The webservice itself is running on Heroku, with access granted to @philip.elson, @bill.little and @tremain.knight. It is automatically deployed upon changes to master on https://github.com/SciTools-incubator/scitools-cla-checker.
+
 ## Where can I see a list of all of those that have signed the CLA?
 
 A JSON document containing a list of those who have signed the CLA can be found at https://script.google.com/macros/s/AKfycbwqZ0JLlOKJEcvYUYFXo77o6nux9tSHvOJISUnk3yHi-Bk0Qanz/exec.
