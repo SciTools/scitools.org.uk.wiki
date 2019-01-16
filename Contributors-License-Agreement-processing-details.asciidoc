@@ -21,7 +21,7 @@ For those with access to the scitools.org.uk Google account, visiting https://sc
 
 ## How does the CLA signing form work?
 
-The form behind https://scitools.org.uk/cla/v4/form is a Google form which populates the a spreadsheet on Google Drive. For those with access to the scitools.org.uk Google account, the form can be found at "CLA/CLA v4 form". The form populates "CLA/CLA v4 Responses".
+The form behind https://scitools.org.uk/cla/v4/form is a Google form which populates a spreadsheet on Google Drive. For those with access to the scitools.org.uk Google account, the form can be found at "CLA/CLA v4 form". The form populates "CLA/CLA v4 Responses".
 
 When a form is completed it adds a new row to the spreadsheet, it also fires a trigger (seen at script.google.com/home/triggers) that runs the script attached to the spreadsheet (can be edited by visiting script.google.com or by opening the form, clicking on the burger then "Script editor"). This trigger (``createPdf()``) uses "CLA/CLA v4" as a template and fills in the blanks based on the freshly submitted data. Once the CLA has been filled in, it is added to "CLA/signed/<gh-handle>" and emailed to the submitter & the SciTools administrators. No further work is required.
 
