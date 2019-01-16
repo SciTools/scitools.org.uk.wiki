@@ -35,5 +35,7 @@ If a submission needs to be modified for any reason (e.g. wrong email address, c
 
 Technically, there is nothing stopping multiple submissions. This should be discouraged though - ideally we would have one CLA per persona on GitHub (some folks have a work and a personal account, in which case it makes sense to allow two submissions).
 
+## Can I remove a CLA signatory / delete a row from the spreadsheet?
 
+Deleting a row from the spreadsheet will result in that user no longer being listed as a CLA signatory. We still have a record of the CLA in "CLA/signed/<gh-handle>" for legal protection for contributions already made. On the whole it is very unusual to want to be removed from the list - we cannot remove the signed CLA, and there is no real advantage to removing the person from the list of people who can contribute in the future (we still have to have their data). The CLA needn't be revoked for a user to cease contributing.
  
